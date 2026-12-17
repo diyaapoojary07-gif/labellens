@@ -1,0 +1,600 @@
+﻿id,name,category,qty,minStock,buy,sell,expiry,barcode,supplier
+1,Bread Loaf,Bakery,8,10,30,40,18-12-2026,DEMO000001,Local Bakery
+2,Milk 1L,Dairy,3,10,52,60,19-12-2026,DEMO000002,Nandini Dairy
+3,Juice,Beverages,15,8,55,70,03-01-2027,DEMO000003,FreshSip Foods
+4,Biscuits,Snacks,25,12,40,50,08-01-2027,DEMO000004,Demo Supplier
+5,Rice 5kg,Grains,5,15,240,280,13-08-2027,DEMO000005,Annapurna Traders
+6,Buns,Bakery,47,13,98,103,08-03-2027,DEMO000006,City Wholesale
+7,Rusk,Bakery,9,6,111,121,19-03-2027,DEMO000007,Fresh Mart
+8,Cake,Bakery,16,9,124,139,30-03-2027,DEMO000008,Daily Needs
+9,Potato Chips,Snacks,23,12,137,157,10-04-2027,DEMO000009,Metro Distributors
+10,Banana Chips,Snacks,30,5,150,175,21-04-2027,DEMO000010,Food World
+11,Namkeen,Snacks,37,8,163,193,02-05-2027,DEMO000011,Local Bakery
+12,Popcorn,Snacks,44,11,176,181,13-05-2027,DEMO000012,Nandini Dairy
+13,Peanuts,Snacks,6,14,189,199,24-05-2027,DEMO000013,FreshSip Foods
+14,Orange Juice,Beverages,13,7,202,217,04-06-2027,DEMO000014,Demo Supplier
+15,Apple Juice,Beverages,20,10,215,235,15-06-2027,DEMO000015,Annapurna Traders
+16,Mango Drink,Beverages,27,13,28,53,26-06-2027,DEMO000016,City Wholesale
+17,Lemon Drink,Beverages,34,6,41,71,07-07-2027,DEMO000017,Fresh Mart
+18,Packaged Water,Beverages,41,9,54,59,18-07-2027,DEMO000018,Daily Needs
+19,Sugar 1kg,Grains,48,12,67,77,29-07-2027,DEMO000019,Metro Distributors
+20,Cooking Oil 1L,Grains,10,5,80,95,09-08-2027,DEMO000020,Food World
+21,Curd 500g,Dairy,17,8,93,113,20-08-2027,DEMO000021,Local Bakery
+22,Paneer 200g,Dairy,24,11,106,131,31-08-2027,DEMO000022,Nandini Dairy
+23,Butter 100g,Dairy,31,14,119,149,11-09-2027,DEMO000023,FreshSip Foods
+24,Cheese 200g,Dairy,38,7,132,137,22-09-2027,DEMO000024,Demo Supplier
+25,Brown Bread,Bakery,45,10,145,155,03-10-2027,DEMO000025,Annapurna Traders
+26,Buns,Bakery,7,13,158,173,14-10-2027,DEMO000026,City Wholesale
+27,Rusk,Bakery,14,6,171,191,25-10-2027,DEMO000027,Fresh Mart
+28,Cake,Bakery,21,9,184,209,05-11-2027,DEMO000028,Daily Needs
+29,Potato Chips,Snacks,28,12,197,227,16-11-2027,DEMO000029,Metro Distributors
+30,Banana Chips,Snacks,35,5,210,215,27-11-2027,DEMO000030,Food World
+31,Namkeen,Snacks,42,8,23,33,08-12-2027,DEMO000031,Local Bakery
+32,Popcorn,Snacks,49,11,36,51,19-12-2027,DEMO000032,Nandini Dairy
+33,Peanuts,Snacks,11,14,49,69,30-12-2027,DEMO000033,FreshSip Foods
+34,Orange Juice,Beverages,18,7,62,87,10-01-2027,DEMO000034,Demo Supplier
+35,Apple Juice,Beverages,25,10,75,105,21-01-2027,DEMO000035,Annapurna Traders
+36,Mango Drink,Beverages,32,13,88,93,01-02-2027,DEMO000036,City Wholesale
+37,Lemon Drink,Beverages,39,6,101,111,12-02-2027,DEMO000037,Fresh Mart
+38,Packaged Water,Beverages,46,9,114,129,23-02-2027,DEMO000038,Daily Needs
+39,Sugar 1kg,Grains,8,12,127,147,06-03-2027,DEMO000039,Metro Distributors
+40,Cooking Oil 1L,Grains,15,5,140,165,17-03-2027,DEMO000040,Food World
+41,Curd 500g,Dairy,22,8,153,183,28-03-2027,DEMO000041,Local Bakery
+42,Paneer 200g,Dairy,29,11,166,171,08-04-2027,DEMO000042,Nandini Dairy
+43,Butter 100g,Dairy,36,14,179,189,19-04-2027,DEMO000043,FreshSip Foods
+44,Cheese 200g,Dairy,43,7,192,207,30-04-2027,DEMO000044,Demo Supplier
+45,Brown Bread,Bakery,5,10,205,225,11-05-2027,DEMO000045,Annapurna Traders
+46,Buns,Bakery,12,13,218,243,22-05-2027,DEMO000046,City Wholesale
+47,Rusk,Bakery,19,6,31,61,02-06-2027,DEMO000047,Fresh Mart
+48,Cake,Bakery,26,9,44,49,13-06-2027,DEMO000048,Daily Needs
+49,Potato Chips,Snacks,33,12,57,67,24-06-2027,DEMO000049,Metro Distributors
+50,Banana Chips,Snacks,40,5,70,85,05-07-2027,DEMO000050,Food World
+51,Namkeen,Snacks,47,8,83,103,16-07-2027,DEMO000051,Local Bakery
+52,Popcorn,Snacks,9,11,96,121,27-07-2027,DEMO000052,Nandini Dairy
+53,Peanuts,Snacks,16,14,109,139,07-08-2027,DEMO000053,FreshSip Foods
+54,Orange Juice,Beverages,23,7,122,127,18-08-2027,DEMO000054,Demo Supplier
+55,Apple Juice,Beverages,30,10,135,145,29-08-2027,DEMO000055,Annapurna Traders
+56,Mango Drink,Beverages,37,13,148,163,09-09-2027,DEMO000056,City Wholesale
+57,Lemon Drink,Beverages,44,6,161,181,20-09-2027,DEMO000057,Fresh Mart
+58,Packaged Water,Beverages,6,9,174,199,01-10-2027,DEMO000058,Daily Needs
+59,Sugar 1kg,Grains,13,12,187,217,12-10-2027,DEMO000059,Metro Distributors
+60,Cooking Oil 1L,Grains,20,5,200,205,23-10-2027,DEMO000060,Food World
+61,Curd 500g,Dairy,27,8,213,223,03-11-2027,DEMO000061,Local Bakery
+62,Paneer 200g,Dairy,34,11,26,41,14-11-2027,DEMO000062,Nandini Dairy
+63,Butter 100g,Dairy,41,14,39,59,25-11-2027,DEMO000063,FreshSip Foods
+64,Cheese 200g,Dairy,48,7,52,77,06-12-2027,DEMO000064,Demo Supplier
+65,Brown Bread,Bakery,10,10,65,95,17-12-2027,DEMO000065,Annapurna Traders
+66,Buns,Bakery,17,13,78,83,28-12-2027,DEMO000066,City Wholesale
+67,Rusk,Bakery,24,6,91,101,08-01-2027,DEMO000067,Fresh Mart
+68,Cake,Bakery,31,9,104,119,19-01-2027,DEMO000068,Daily Needs
+69,Potato Chips,Snacks,38,12,117,137,30-01-2027,DEMO000069,Metro Distributors
+70,Banana Chips,Snacks,45,5,130,155,10-02-2027,DEMO000070,Food World
+71,Namkeen,Snacks,7,8,143,173,21-02-2027,DEMO000071,Local Bakery
+72,Popcorn,Snacks,14,11,156,161,04-03-2027,DEMO000072,Nandini Dairy
+73,Peanuts,Snacks,21,14,169,179,15-03-2027,DEMO000073,FreshSip Foods
+74,Orange Juice,Beverages,28,7,182,197,26-03-2027,DEMO000074,Demo Supplier
+75,Apple Juice,Beverages,35,10,195,215,06-04-2027,DEMO000075,Annapurna Traders
+76,Mango Drink,Beverages,42,13,208,233,17-04-2027,DEMO000076,City Wholesale
+77,Lemon Drink,Beverages,49,6,21,51,28-04-2027,DEMO000077,Fresh Mart
+78,Packaged Water,Beverages,11,9,34,39,09-05-2027,DEMO000078,Daily Needs
+79,Sugar 1kg,Grains,18,12,47,57,20-05-2027,DEMO000079,Metro Distributors
+80,Cooking Oil 1L,Grains,25,5,60,75,31-05-2027,DEMO000080,Food World
+81,Curd 500g,Dairy,32,8,73,93,11-06-2027,DEMO000081,Local Bakery
+82,Paneer 200g,Dairy,39,11,86,111,22-06-2027,DEMO000082,Nandini Dairy
+83,Butter 100g,Dairy,46,14,99,129,03-07-2027,DEMO000083,FreshSip Foods
+84,Cheese 200g,Dairy,8,7,112,117,14-07-2027,DEMO000084,Demo Supplier
+85,Brown Bread,Bakery,15,10,125,135,25-07-2027,DEMO000085,Annapurna Traders
+86,Buns,Bakery,22,13,138,153,05-08-2027,DEMO000086,City Wholesale
+87,Rusk,Bakery,29,6,151,171,16-08-2027,DEMO000087,Fresh Mart
+88,Cake,Bakery,36,9,164,189,27-08-2027,DEMO000088,Daily Needs
+89,Potato Chips,Snacks,43,12,177,207,07-09-2027,DEMO000089,Metro Distributors
+90,Banana Chips,Snacks,5,5,190,195,18-09-2027,DEMO000090,Food World
+91,Namkeen,Snacks,12,8,203,213,29-09-2027,DEMO000091,Local Bakery
+92,Popcorn,Snacks,19,11,216,231,10-10-2027,DEMO000092,Nandini Dairy
+93,Peanuts,Snacks,26,14,29,49,21-10-2027,DEMO000093,FreshSip Foods
+94,Orange Juice,Beverages,33,7,42,67,01-11-2027,DEMO000094,Demo Supplier
+95,Apple Juice,Beverages,40,10,55,85,12-11-2027,DEMO000095,Annapurna Traders
+96,Mango Drink,Beverages,47,13,68,73,23-11-2027,DEMO000096,City Wholesale
+97,Lemon Drink,Beverages,9,6,81,91,04-12-2027,DEMO000097,Fresh Mart
+98,Packaged Water,Beverages,16,9,94,109,15-12-2027,DEMO000098,Daily Needs
+99,Sugar 1kg,Grains,23,12,107,127,26-12-2027,DEMO000099,Metro Distributors
+100,Cooking Oil 1L,Grains,30,5,120,145,06-01-2027,DEMO000100,Food World
+101,Curd 500g,Dairy,37,8,133,163,17-01-2027,DEMO000101,Local Bakery
+102,Paneer 200g,Dairy,44,11,146,151,28-01-2027,DEMO000102,Nandini Dairy
+103,Butter 100g,Dairy,6,14,159,169,08-02-2027,DEMO000103,FreshSip Foods
+104,Cheese 200g,Dairy,13,7,172,187,19-02-2027,DEMO000104,Demo Supplier
+105,Brown Bread,Bakery,20,10,185,205,02-03-2027,DEMO000105,Annapurna Traders
+106,Buns,Bakery,27,13,198,223,13-03-2027,DEMO000106,City Wholesale
+107,Rusk,Bakery,34,6,211,241,24-03-2027,DEMO000107,Fresh Mart
+108,Cake,Bakery,41,9,24,29,04-04-2027,DEMO000108,Daily Needs
+109,Potato Chips,Snacks,48,12,37,47,15-04-2027,DEMO000109,Metro Distributors
+110,Banana Chips,Snacks,10,5,50,65,26-04-2027,DEMO000110,Food World
+111,Namkeen,Snacks,17,8,63,83,07-05-2027,DEMO000111,Local Bakery
+112,Popcorn,Snacks,24,11,76,101,18-05-2027,DEMO000112,Nandini Dairy
+113,Peanuts,Snacks,31,14,89,119,29-05-2027,DEMO000113,FreshSip Foods
+114,Orange Juice,Beverages,38,7,102,107,09-06-2027,DEMO000114,Demo Supplier
+115,Apple Juice,Beverages,45,10,115,125,20-06-2027,DEMO000115,Annapurna Traders
+116,Mango Drink,Beverages,7,13,128,143,01-07-2027,DEMO000116,City Wholesale
+117,Lemon Drink,Beverages,14,6,141,161,12-07-2027,DEMO000117,Fresh Mart
+118,Packaged Water,Beverages,21,9,154,179,23-07-2027,DEMO000118,Daily Needs
+119,Sugar 1kg,Grains,28,12,167,197,03-08-2027,DEMO000119,Metro Distributors
+120,Cooking Oil 1L,Grains,35,5,180,185,14-08-2027,DEMO000120,Food World
+121,Curd 500g,Dairy,42,8,193,203,25-08-2027,DEMO000121,Local Bakery
+122,Paneer 200g,Dairy,49,11,206,221,05-09-2027,DEMO000122,Nandini Dairy
+123,Butter 100g,Dairy,11,14,219,239,16-09-2027,DEMO000123,FreshSip Foods
+124,Cheese 200g,Dairy,18,7,32,57,27-09-2027,DEMO000124,Demo Supplier
+125,Brown Bread,Bakery,25,10,45,75,08-10-2027,DEMO000125,Annapurna Traders
+126,Buns,Bakery,32,13,58,63,19-10-2027,DEMO000126,City Wholesale
+127,Rusk,Bakery,39,6,71,81,30-10-2027,DEMO000127,Fresh Mart
+128,Cake,Bakery,46,9,84,99,10-11-2027,DEMO000128,Daily Needs
+129,Potato Chips,Snacks,8,12,97,117,21-11-2027,DEMO000129,Metro Distributors
+130,Banana Chips,Snacks,15,5,110,135,02-12-2027,DEMO000130,Food World
+131,Namkeen,Snacks,22,8,123,153,13-12-2027,DEMO000131,Local Bakery
+132,Popcorn,Snacks,29,11,136,141,24-12-2027,DEMO000132,Nandini Dairy
+133,Peanuts,Snacks,36,14,149,159,04-01-2027,DEMO000133,FreshSip Foods
+134,Orange Juice,Beverages,43,7,162,177,15-01-2027,DEMO000134,Demo Supplier
+135,Apple Juice,Beverages,5,10,175,195,26-01-2027,DEMO000135,Annapurna Traders
+136,Mango Drink,Beverages,12,13,188,213,06-02-2027,DEMO000136,City Wholesale
+137,Lemon Drink,Beverages,19,6,201,231,17-02-2027,DEMO000137,Fresh Mart
+138,Packaged Water,Beverages,26,9,214,219,28-02-2027,DEMO000138,Daily Needs
+139,Sugar 1kg,Grains,33,12,27,37,11-03-2027,DEMO000139,Metro Distributors
+140,Cooking Oil 1L,Grains,40,5,40,55,22-03-2027,DEMO000140,Food World
+141,Curd 500g,Dairy,47,8,53,73,02-04-2027,DEMO000141,Local Bakery
+142,Paneer 200g,Dairy,9,11,66,91,13-04-2027,DEMO000142,Nandini Dairy
+143,Butter 100g,Dairy,16,14,79,109,24-04-2027,DEMO000143,FreshSip Foods
+144,Cheese 200g,Dairy,23,7,92,97,05-05-2027,DEMO000144,Demo Supplier
+145,Brown Bread,Bakery,30,10,105,115,16-05-2027,DEMO000145,Annapurna Traders
+146,Buns,Bakery,37,13,118,133,27-05-2027,DEMO000146,City Wholesale
+147,Rusk,Bakery,44,6,131,151,07-06-2027,DEMO000147,Fresh Mart
+148,Cake,Bakery,6,9,144,169,18-06-2027,DEMO000148,Daily Needs
+149,Potato Chips,Snacks,13,12,157,187,29-06-2027,DEMO000149,Metro Distributors
+150,Banana Chips,Snacks,20,5,170,175,10-07-2027,DEMO000150,Food World
+151,Namkeen,Snacks,27,8,183,193,21-07-2027,DEMO000151,Local Bakery
+152,Popcorn,Snacks,34,11,196,211,01-08-2027,DEMO000152,Nandini Dairy
+153,Peanuts,Snacks,41,14,209,229,12-08-2027,DEMO000153,FreshSip Foods
+154,Orange Juice,Beverages,48,7,22,47,23-08-2027,DEMO000154,Demo Supplier
+155,Apple Juice,Beverages,10,10,35,65,03-09-2027,DEMO000155,Annapurna Traders
+156,Mango Drink,Beverages,17,13,48,53,14-09-2027,DEMO000156,City Wholesale
+157,Lemon Drink,Beverages,24,6,61,71,25-09-2027,DEMO000157,Fresh Mart
+158,Packaged Water,Beverages,31,9,74,89,06-10-2027,DEMO000158,Daily Needs
+159,Sugar 1kg,Grains,38,12,87,107,17-10-2027,DEMO000159,Metro Distributors
+160,Cooking Oil 1L,Grains,45,5,100,125,28-10-2027,DEMO000160,Food World
+161,Curd 500g,Dairy,7,8,113,143,08-11-2027,DEMO000161,Local Bakery
+162,Paneer 200g,Dairy,14,11,126,131,19-11-2027,DEMO000162,Nandini Dairy
+163,Butter 100g,Dairy,21,14,139,149,30-11-2027,DEMO000163,FreshSip Foods
+164,Cheese 200g,Dairy,28,7,152,167,11-12-2027,DEMO000164,Demo Supplier
+165,Brown Bread,Bakery,35,10,165,185,22-12-2027,DEMO000165,Annapurna Traders
+166,Buns,Bakery,42,13,178,203,02-01-2027,DEMO000166,City Wholesale
+167,Rusk,Bakery,49,6,191,221,13-01-2027,DEMO000167,Fresh Mart
+168,Cake,Bakery,11,9,204,209,24-01-2027,DEMO000168,Daily Needs
+169,Potato Chips,Snacks,18,12,217,227,04-02-2027,DEMO000169,Metro Distributors
+170,Banana Chips,Snacks,25,5,30,45,15-02-2027,DEMO000170,Food World
+171,Namkeen,Snacks,32,8,43,63,26-02-2027,DEMO000171,Local Bakery
+172,Popcorn,Snacks,39,11,56,81,09-03-2027,DEMO000172,Nandini Dairy
+173,Peanuts,Snacks,46,14,69,99,20-03-2027,DEMO000173,FreshSip Foods
+174,Orange Juice,Beverages,8,7,82,87,31-03-2027,DEMO000174,Demo Supplier
+175,Apple Juice,Beverages,15,10,95,105,11-04-2027,DEMO000175,Annapurna Traders
+176,Mango Drink,Beverages,22,13,108,123,22-04-2027,DEMO000176,City Wholesale
+177,Lemon Drink,Beverages,29,6,121,141,03-05-2027,DEMO000177,Fresh Mart
+178,Packaged Water,Beverages,36,9,134,159,14-05-2027,DEMO000178,Daily Needs
+179,Sugar 1kg,Grains,43,12,147,177,25-05-2027,DEMO000179,Metro Distributors
+180,Cooking Oil 1L,Grains,5,5,160,165,05-06-2027,DEMO000180,Food World
+181,Curd 500g,Dairy,12,8,173,183,16-06-2027,DEMO000181,Local Bakery
+182,Paneer 200g,Dairy,19,11,186,201,27-06-2027,DEMO000182,Nandini Dairy
+183,Butter 100g,Dairy,26,14,199,219,08-07-2027,DEMO000183,FreshSip Foods
+184,Cheese 200g,Dairy,33,7,212,237,19-07-2027,DEMO000184,Demo Supplier
+185,Brown Bread,Bakery,40,10,25,55,30-07-2027,DEMO000185,Annapurna Traders
+186,Buns,Bakery,47,13,38,43,10-08-2027,DEMO000186,City Wholesale
+187,Rusk,Bakery,9,6,51,61,21-08-2027,DEMO000187,Fresh Mart
+188,Cake,Bakery,16,9,64,79,01-09-2027,DEMO000188,Daily Needs
+189,Potato Chips,Snacks,23,12,77,97,12-09-2027,DEMO000189,Metro Distributors
+190,Banana Chips,Snacks,30,5,90,115,23-09-2027,DEMO000190,Food World
+191,Namkeen,Snacks,37,8,103,133,04-10-2027,DEMO000191,Local Bakery
+192,Popcorn,Snacks,44,11,116,121,15-10-2027,DEMO000192,Nandini Dairy
+193,Peanuts,Snacks,6,14,129,139,26-10-2027,DEMO000193,FreshSip Foods
+194,Orange Juice,Beverages,13,7,142,157,06-11-2027,DEMO000194,Demo Supplier
+195,Apple Juice,Beverages,20,10,155,175,17-11-2027,DEMO000195,Annapurna Traders
+196,Mango Drink,Beverages,27,13,168,193,28-11-2027,DEMO000196,City Wholesale
+197,Lemon Drink,Beverages,34,6,181,211,09-12-2027,DEMO000197,Fresh Mart
+198,Packaged Water,Beverages,41,9,194,199,20-12-2027,DEMO000198,Daily Needs
+199,Sugar 1kg,Grains,48,12,207,217,31-12-2027,DEMO000199,Metro Distributors
+200,Cooking Oil 1L,Grains,10,5,20,35,11-01-2027,DEMO000200,Food World
+201,Curd 500g,Dairy,17,8,33,53,22-01-2027,DEMO000201,Local Bakery
+202,Paneer 200g,Dairy,24,11,46,71,02-02-2027,DEMO000202,Nandini Dairy
+203,Butter 100g,Dairy,31,14,59,89,13-02-2027,DEMO000203,FreshSip Foods
+204,Cheese 200g,Dairy,38,7,72,77,24-02-2027,DEMO000204,Demo Supplier
+205,Brown Bread,Bakery,45,10,85,95,07-03-2027,DEMO000205,Annapurna Traders
+206,Buns,Bakery,7,13,98,113,18-03-2027,DEMO000206,City Wholesale
+207,Rusk,Bakery,14,6,111,131,29-03-2027,DEMO000207,Fresh Mart
+208,Cake,Bakery,21,9,124,149,09-04-2027,DEMO000208,Daily Needs
+209,Potato Chips,Snacks,28,12,137,167,20-04-2027,DEMO000209,Metro Distributors
+210,Banana Chips,Snacks,35,5,150,155,01-05-2027,DEMO000210,Food World
+211,Namkeen,Snacks,42,8,163,173,12-05-2027,DEMO000211,Local Bakery
+212,Popcorn,Snacks,49,11,176,191,23-05-2027,DEMO000212,Nandini Dairy
+213,Peanuts,Snacks,11,14,189,209,03-06-2027,DEMO000213,FreshSip Foods
+214,Orange Juice,Beverages,18,7,202,227,14-06-2027,DEMO000214,Demo Supplier
+215,Apple Juice,Beverages,25,10,215,245,25-06-2027,DEMO000215,Annapurna Traders
+216,Mango Drink,Beverages,32,13,28,33,06-07-2027,DEMO000216,City Wholesale
+217,Lemon Drink,Beverages,39,6,41,51,17-07-2027,DEMO000217,Fresh Mart
+218,Packaged Water,Beverages,46,9,54,69,28-07-2027,DEMO000218,Daily Needs
+219,Sugar 1kg,Grains,8,12,67,87,08-08-2027,DEMO000219,Metro Distributors
+220,Cooking Oil 1L,Grains,15,5,80,105,19-08-2027,DEMO000220,Food World
+221,Curd 500g,Dairy,22,8,93,123,30-08-2027,DEMO000221,Local Bakery
+222,Paneer 200g,Dairy,29,11,106,111,10-09-2027,DEMO000222,Nandini Dairy
+223,Butter 100g,Dairy,36,14,119,129,21-09-2027,DEMO000223,FreshSip Foods
+224,Cheese 200g,Dairy,43,7,132,147,02-10-2027,DEMO000224,Demo Supplier
+225,Brown Bread,Bakery,5,10,145,165,13-10-2027,DEMO000225,Annapurna Traders
+226,Buns,Bakery,12,13,158,183,24-10-2027,DEMO000226,City Wholesale
+227,Rusk,Bakery,19,6,171,201,04-11-2027,DEMO000227,Fresh Mart
+228,Cake,Bakery,26,9,184,189,15-11-2027,DEMO000228,Daily Needs
+229,Potato Chips,Snacks,33,12,197,207,26-11-2027,DEMO000229,Metro Distributors
+230,Banana Chips,Snacks,40,5,210,225,07-12-2027,DEMO000230,Food World
+231,Namkeen,Snacks,47,8,23,43,18-12-2027,DEMO000231,Local Bakery
+232,Popcorn,Snacks,9,11,36,61,29-12-2027,DEMO000232,Nandini Dairy
+233,Peanuts,Snacks,16,14,49,79,09-01-2027,DEMO000233,FreshSip Foods
+234,Orange Juice,Beverages,23,7,62,67,20-01-2027,DEMO000234,Demo Supplier
+235,Apple Juice,Beverages,30,10,75,85,31-01-2027,DEMO000235,Annapurna Traders
+236,Mango Drink,Beverages,37,13,88,103,11-02-2027,DEMO000236,City Wholesale
+237,Lemon Drink,Beverages,44,6,101,121,22-02-2027,DEMO000237,Fresh Mart
+238,Packaged Water,Beverages,6,9,114,139,05-03-2027,DEMO000238,Daily Needs
+239,Sugar 1kg,Grains,13,12,127,157,16-03-2027,DEMO000239,Metro Distributors
+240,Cooking Oil 1L,Grains,20,5,140,145,27-03-2027,DEMO000240,Food World
+241,Curd 500g,Dairy,27,8,153,163,07-04-2027,DEMO000241,Local Bakery
+242,Paneer 200g,Dairy,34,11,166,181,18-04-2027,DEMO000242,Nandini Dairy
+243,Butter 100g,Dairy,41,14,179,199,29-04-2027,DEMO000243,FreshSip Foods
+244,Cheese 200g,Dairy,48,7,192,217,10-05-2027,DEMO000244,Demo Supplier
+245,Brown Bread,Bakery,10,10,205,235,21-05-2027,DEMO000245,Annapurna Traders
+246,Buns,Bakery,17,13,218,223,01-06-2027,DEMO000246,City Wholesale
+247,Rusk,Bakery,24,6,31,41,12-06-2027,DEMO000247,Fresh Mart
+248,Cake,Bakery,31,9,44,59,23-06-2027,DEMO000248,Daily Needs
+249,Potato Chips,Snacks,38,12,57,77,04-07-2027,DEMO000249,Metro Distributors
+250,Banana Chips,Snacks,45,5,70,95,15-07-2027,DEMO000250,Food World
+251,Namkeen,Snacks,7,8,83,113,26-07-2027,DEMO000251,Local Bakery
+252,Popcorn,Snacks,14,11,96,101,06-08-2027,DEMO000252,Nandini Dairy
+253,Peanuts,Snacks,21,14,109,119,17-08-2027,DEMO000253,FreshSip Foods
+254,Orange Juice,Beverages,28,7,122,137,28-08-2027,DEMO000254,Demo Supplier
+255,Apple Juice,Beverages,35,10,135,155,08-09-2027,DEMO000255,Annapurna Traders
+256,Mango Drink,Beverages,42,13,148,173,19-09-2027,DEMO000256,City Wholesale
+257,Lemon Drink,Beverages,49,6,161,191,30-09-2027,DEMO000257,Fresh Mart
+258,Packaged Water,Beverages,11,9,174,179,11-10-2027,DEMO000258,Daily Needs
+259,Sugar 1kg,Grains,18,12,187,197,22-10-2027,DEMO000259,Metro Distributors
+260,Cooking Oil 1L,Grains,25,5,200,215,02-11-2027,DEMO000260,Food World
+261,Curd 500g,Dairy,32,8,213,233,13-11-2027,DEMO000261,Local Bakery
+262,Paneer 200g,Dairy,39,11,26,51,24-11-2027,DEMO000262,Nandini Dairy
+263,Butter 100g,Dairy,46,14,39,69,05-12-2027,DEMO000263,FreshSip Foods
+264,Cheese 200g,Dairy,8,7,52,57,16-12-2027,DEMO000264,Demo Supplier
+265,Brown Bread,Bakery,15,10,65,75,27-12-2027,DEMO000265,Annapurna Traders
+266,Buns,Bakery,22,13,78,93,07-01-2027,DEMO000266,City Wholesale
+267,Rusk,Bakery,29,6,91,111,18-01-2027,DEMO000267,Fresh Mart
+268,Cake,Bakery,36,9,104,129,29-01-2027,DEMO000268,Daily Needs
+269,Potato Chips,Snacks,43,12,117,147,09-02-2027,DEMO000269,Metro Distributors
+270,Banana Chips,Snacks,5,5,130,135,20-02-2027,DEMO000270,Food World
+271,Namkeen,Snacks,12,8,143,153,03-03-2027,DEMO000271,Local Bakery
+272,Popcorn,Snacks,19,11,156,171,14-03-2027,DEMO000272,Nandini Dairy
+273,Peanuts,Snacks,26,14,169,189,25-03-2027,DEMO000273,FreshSip Foods
+274,Orange Juice,Beverages,33,7,182,207,05-04-2027,DEMO000274,Demo Supplier
+275,Apple Juice,Beverages,40,10,195,225,16-04-2027,DEMO000275,Annapurna Traders
+276,Mango Drink,Beverages,47,13,208,213,27-04-2027,DEMO000276,City Wholesale
+277,Lemon Drink,Beverages,9,6,21,31,08-05-2027,DEMO000277,Fresh Mart
+278,Packaged Water,Beverages,16,9,34,49,19-05-2027,DEMO000278,Daily Needs
+279,Sugar 1kg,Grains,23,12,47,67,30-05-2027,DEMO000279,Metro Distributors
+280,Cooking Oil 1L,Grains,30,5,60,85,10-06-2027,DEMO000280,Food World
+281,Curd 500g,Dairy,37,8,73,103,21-06-2027,DEMO000281,Local Bakery
+282,Paneer 200g,Dairy,44,11,86,91,02-07-2027,DEMO000282,Nandini Dairy
+283,Butter 100g,Dairy,6,14,99,109,13-07-2027,DEMO000283,FreshSip Foods
+284,Cheese 200g,Dairy,13,7,112,127,24-07-2027,DEMO000284,Demo Supplier
+285,Brown Bread,Bakery,20,10,125,145,04-08-2027,DEMO000285,Annapurna Traders
+286,Buns,Bakery,27,13,138,163,15-08-2027,DEMO000286,City Wholesale
+287,Rusk,Bakery,34,6,151,181,26-08-2027,DEMO000287,Fresh Mart
+288,Cake,Bakery,41,9,164,169,06-09-2027,DEMO000288,Daily Needs
+289,Potato Chips,Snacks,48,12,177,187,17-09-2027,DEMO000289,Metro Distributors
+290,Banana Chips,Snacks,10,5,190,205,28-09-2027,DEMO000290,Food World
+291,Namkeen,Snacks,17,8,203,223,09-10-2027,DEMO000291,Local Bakery
+292,Popcorn,Snacks,24,11,216,241,20-10-2027,DEMO000292,Nandini Dairy
+293,Peanuts,Snacks,31,14,29,59,31-10-2027,DEMO000293,FreshSip Foods
+294,Orange Juice,Beverages,38,7,42,47,11-11-2027,DEMO000294,Demo Supplier
+295,Apple Juice,Beverages,45,10,55,65,22-11-2027,DEMO000295,Annapurna Traders
+296,Mango Drink,Beverages,7,13,68,83,03-12-2027,DEMO000296,City Wholesale
+297,Lemon Drink,Beverages,14,6,81,101,14-12-2027,DEMO000297,Fresh Mart
+298,Packaged Water,Beverages,21,9,94,119,25-12-2027,DEMO000298,Daily Needs
+299,Sugar 1kg,Grains,28,12,107,137,05-01-2027,DEMO000299,Metro Distributors
+300,Cooking Oil 1L,Grains,35,5,120,125,16-01-2027,DEMO000300,Food World
+301,Curd 500g,Dairy,42,8,133,143,27-01-2027,DEMO000301,Local Bakery
+302,Paneer 200g,Dairy,49,11,146,161,07-02-2027,DEMO000302,Nandini Dairy
+303,Butter 100g,Dairy,11,14,159,179,18-02-2027,DEMO000303,FreshSip Foods
+304,Cheese 200g,Dairy,18,7,172,197,01-03-2027,DEMO000304,Demo Supplier
+305,Brown Bread,Bakery,25,10,185,215,12-03-2027,DEMO000305,Annapurna Traders
+306,Buns,Bakery,32,13,198,203,23-03-2027,DEMO000306,City Wholesale
+307,Rusk,Bakery,39,6,211,221,03-04-2027,DEMO000307,Fresh Mart
+308,Cake,Bakery,46,9,24,39,14-04-2027,DEMO000308,Daily Needs
+309,Potato Chips,Snacks,8,12,37,57,25-04-2027,DEMO000309,Metro Distributors
+310,Banana Chips,Snacks,15,5,50,75,06-05-2027,DEMO000310,Food World
+311,Namkeen,Snacks,22,8,63,93,17-05-2027,DEMO000311,Local Bakery
+312,Popcorn,Snacks,29,11,76,81,28-05-2027,DEMO000312,Nandini Dairy
+313,Peanuts,Snacks,36,14,89,99,08-06-2027,DEMO000313,FreshSip Foods
+314,Orange Juice,Beverages,43,7,102,117,19-06-2027,DEMO000314,Demo Supplier
+315,Apple Juice,Beverages,5,10,115,135,30-06-2027,DEMO000315,Annapurna Traders
+316,Mango Drink,Beverages,12,13,128,153,11-07-2027,DEMO000316,City Wholesale
+317,Lemon Drink,Beverages,19,6,141,171,22-07-2027,DEMO000317,Fresh Mart
+318,Packaged Water,Beverages,26,9,154,159,02-08-2027,DEMO000318,Daily Needs
+319,Sugar 1kg,Grains,33,12,167,177,13-08-2027,DEMO000319,Metro Distributors
+320,Cooking Oil 1L,Grains,40,5,180,195,24-08-2027,DEMO000320,Food World
+321,Curd 500g,Dairy,47,8,193,213,04-09-2027,DEMO000321,Local Bakery
+322,Paneer 200g,Dairy,9,11,206,231,15-09-2027,DEMO000322,Nandini Dairy
+323,Butter 100g,Dairy,16,14,219,249,26-09-2027,DEMO000323,FreshSip Foods
+324,Cheese 200g,Dairy,23,7,32,37,07-10-2027,DEMO000324,Demo Supplier
+325,Brown Bread,Bakery,30,10,45,55,18-10-2027,DEMO000325,Annapurna Traders
+326,Buns,Bakery,37,13,58,73,29-10-2027,DEMO000326,City Wholesale
+327,Rusk,Bakery,44,6,71,91,09-11-2027,DEMO000327,Fresh Mart
+328,Cake,Bakery,6,9,84,109,20-11-2027,DEMO000328,Daily Needs
+329,Potato Chips,Snacks,13,12,97,127,01-12-2027,DEMO000329,Metro Distributors
+330,Banana Chips,Snacks,20,5,110,115,12-12-2027,DEMO000330,Food World
+331,Namkeen,Snacks,27,8,123,133,23-12-2027,DEMO000331,Local Bakery
+332,Popcorn,Snacks,34,11,136,151,03-01-2027,DEMO000332,Nandini Dairy
+333,Peanuts,Snacks,41,14,149,169,14-01-2027,DEMO000333,FreshSip Foods
+334,Orange Juice,Beverages,48,7,162,187,25-01-2027,DEMO000334,Demo Supplier
+335,Apple Juice,Beverages,10,10,175,205,05-02-2027,DEMO000335,Annapurna Traders
+336,Mango Drink,Beverages,17,13,188,193,16-02-2027,DEMO000336,City Wholesale
+337,Lemon Drink,Beverages,24,6,201,211,27-02-2027,DEMO000337,Fresh Mart
+338,Packaged Water,Beverages,31,9,214,229,10-03-2027,DEMO000338,Daily Needs
+339,Sugar 1kg,Grains,38,12,27,47,21-03-2027,DEMO000339,Metro Distributors
+340,Cooking Oil 1L,Grains,45,5,40,65,01-04-2027,DEMO000340,Food World
+341,Curd 500g,Dairy,7,8,53,83,12-04-2027,DEMO000341,Local Bakery
+342,Paneer 200g,Dairy,14,11,66,71,23-04-2027,DEMO000342,Nandini Dairy
+343,Butter 100g,Dairy,21,14,79,89,04-05-2027,DEMO000343,FreshSip Foods
+344,Cheese 200g,Dairy,28,7,92,107,15-05-2027,DEMO000344,Demo Supplier
+345,Brown Bread,Bakery,35,10,105,125,26-05-2027,DEMO000345,Annapurna Traders
+346,Buns,Bakery,42,13,118,143,06-06-2027,DEMO000346,City Wholesale
+347,Rusk,Bakery,49,6,131,161,17-06-2027,DEMO000347,Fresh Mart
+348,Cake,Bakery,11,9,144,149,28-06-2027,DEMO000348,Daily Needs
+349,Potato Chips,Snacks,18,12,157,167,09-07-2027,DEMO000349,Metro Distributors
+350,Banana Chips,Snacks,25,5,170,185,20-07-2027,DEMO000350,Food World
+351,Namkeen,Snacks,32,8,183,203,31-07-2027,DEMO000351,Local Bakery
+352,Popcorn,Snacks,39,11,196,221,11-08-2027,DEMO000352,Nandini Dairy
+353,Peanuts,Snacks,46,14,209,239,22-08-2027,DEMO000353,FreshSip Foods
+354,Orange Juice,Beverages,8,7,22,27,02-09-2027,DEMO000354,Demo Supplier
+355,Apple Juice,Beverages,15,10,35,45,13-09-2027,DEMO000355,Annapurna Traders
+356,Mango Drink,Beverages,22,13,48,63,24-09-2027,DEMO000356,City Wholesale
+357,Lemon Drink,Beverages,29,6,61,81,05-10-2027,DEMO000357,Fresh Mart
+358,Packaged Water,Beverages,36,9,74,99,16-10-2027,DEMO000358,Daily Needs
+359,Sugar 1kg,Grains,43,12,87,117,27-10-2027,DEMO000359,Metro Distributors
+360,Cooking Oil 1L,Grains,5,5,100,105,07-11-2027,DEMO000360,Food World
+361,Curd 500g,Dairy,12,8,113,123,18-11-2027,DEMO000361,Local Bakery
+362,Paneer 200g,Dairy,19,11,126,141,29-11-2027,DEMO000362,Nandini Dairy
+363,Butter 100g,Dairy,26,14,139,159,10-12-2027,DEMO000363,FreshSip Foods
+364,Cheese 200g,Dairy,33,7,152,177,21-12-2027,DEMO000364,Demo Supplier
+365,Brown Bread,Bakery,40,10,165,195,01-01-2027,DEMO000365,Annapurna Traders
+366,Buns,Bakery,47,13,178,183,12-01-2027,DEMO000366,City Wholesale
+367,Rusk,Bakery,9,6,191,201,23-01-2027,DEMO000367,Fresh Mart
+368,Cake,Bakery,16,9,204,219,03-02-2027,DEMO000368,Daily Needs
+369,Potato Chips,Snacks,23,12,217,237,14-02-2027,DEMO000369,Metro Distributors
+370,Banana Chips,Snacks,30,5,30,55,25-02-2027,DEMO000370,Food World
+371,Namkeen,Snacks,37,8,43,73,08-03-2027,DEMO000371,Local Bakery
+372,Popcorn,Snacks,44,11,56,61,19-03-2027,DEMO000372,Nandini Dairy
+373,Peanuts,Snacks,6,14,69,79,30-03-2027,DEMO000373,FreshSip Foods
+374,Orange Juice,Beverages,13,7,82,97,10-04-2027,DEMO000374,Demo Supplier
+375,Apple Juice,Beverages,20,10,95,115,21-04-2027,DEMO000375,Annapurna Traders
+376,Mango Drink,Beverages,27,13,108,133,02-05-2027,DEMO000376,City Wholesale
+377,Lemon Drink,Beverages,34,6,121,151,13-05-2027,DEMO000377,Fresh Mart
+378,Packaged Water,Beverages,41,9,134,139,24-05-2027,DEMO000378,Daily Needs
+379,Sugar 1kg,Grains,48,12,147,157,04-06-2027,DEMO000379,Metro Distributors
+380,Cooking Oil 1L,Grains,10,5,160,175,15-06-2027,DEMO000380,Food World
+381,Curd 500g,Dairy,17,8,173,193,26-06-2027,DEMO000381,Local Bakery
+382,Paneer 200g,Dairy,24,11,186,211,07-07-2027,DEMO000382,Nandini Dairy
+383,Butter 100g,Dairy,31,14,199,229,18-07-2027,DEMO000383,FreshSip Foods
+384,Cheese 200g,Dairy,38,7,212,217,29-07-2027,DEMO000384,Demo Supplier
+385,Brown Bread,Bakery,45,10,25,35,09-08-2027,DEMO000385,Annapurna Traders
+386,Buns,Bakery,7,13,38,53,20-08-2027,DEMO000386,City Wholesale
+387,Rusk,Bakery,14,6,51,71,31-08-2027,DEMO000387,Fresh Mart
+388,Cake,Bakery,21,9,64,89,11-09-2027,DEMO000388,Daily Needs
+389,Potato Chips,Snacks,28,12,77,107,22-09-2027,DEMO000389,Metro Distributors
+390,Banana Chips,Snacks,35,5,90,95,03-10-2027,DEMO000390,Food World
+391,Namkeen,Snacks,42,8,103,113,14-10-2027,DEMO000391,Local Bakery
+392,Popcorn,Snacks,49,11,116,131,25-10-2027,DEMO000392,Nandini Dairy
+393,Peanuts,Snacks,11,14,129,149,05-11-2027,DEMO000393,FreshSip Foods
+394,Orange Juice,Beverages,18,7,142,167,16-11-2027,DEMO000394,Demo Supplier
+395,Apple Juice,Beverages,25,10,155,185,27-11-2027,DEMO000395,Annapurna Traders
+396,Mango Drink,Beverages,32,13,168,173,08-12-2027,DEMO000396,City Wholesale
+397,Lemon Drink,Beverages,39,6,181,191,19-12-2027,DEMO000397,Fresh Mart
+398,Packaged Water,Beverages,46,9,194,209,30-12-2027,DEMO000398,Daily Needs
+399,Sugar 1kg,Grains,8,12,207,227,10-01-2027,DEMO000399,Metro Distributors
+400,Cooking Oil 1L,Grains,15,5,20,45,21-01-2027,DEMO000400,Food World
+401,Curd 500g,Dairy,22,8,33,63,01-02-2027,DEMO000401,Local Bakery
+402,Paneer 200g,Dairy,29,11,46,51,12-02-2027,DEMO000402,Nandini Dairy
+403,Butter 100g,Dairy,36,14,59,69,23-02-2027,DEMO000403,FreshSip Foods
+404,Cheese 200g,Dairy,43,7,72,87,06-03-2027,DEMO000404,Demo Supplier
+405,Brown Bread,Bakery,5,10,85,105,17-03-2027,DEMO000405,Annapurna Traders
+406,Buns,Bakery,12,13,98,123,28-03-2027,DEMO000406,City Wholesale
+407,Rusk,Bakery,19,6,111,141,08-04-2027,DEMO000407,Fresh Mart
+408,Cake,Bakery,26,9,124,129,19-04-2027,DEMO000408,Daily Needs
+409,Potato Chips,Snacks,33,12,137,147,30-04-2027,DEMO000409,Metro Distributors
+410,Banana Chips,Snacks,40,5,150,165,11-05-2027,DEMO000410,Food World
+411,Namkeen,Snacks,47,8,163,183,22-05-2027,DEMO000411,Local Bakery
+412,Popcorn,Snacks,9,11,176,201,02-06-2027,DEMO000412,Nandini Dairy
+413,Peanuts,Snacks,16,14,189,219,13-06-2027,DEMO000413,FreshSip Foods
+414,Orange Juice,Beverages,23,7,202,207,24-06-2027,DEMO000414,Demo Supplier
+415,Apple Juice,Beverages,30,10,215,225,05-07-2027,DEMO000415,Annapurna Traders
+416,Mango Drink,Beverages,37,13,28,43,16-07-2027,DEMO000416,City Wholesale
+417,Lemon Drink,Beverages,44,6,41,61,27-07-2027,DEMO000417,Fresh Mart
+418,Packaged Water,Beverages,6,9,54,79,07-08-2027,DEMO000418,Daily Needs
+419,Sugar 1kg,Grains,13,12,67,97,18-08-2027,DEMO000419,Metro Distributors
+420,Cooking Oil 1L,Grains,20,5,80,85,29-08-2027,DEMO000420,Food World
+421,Curd 500g,Dairy,27,8,93,103,09-09-2027,DEMO000421,Local Bakery
+422,Paneer 200g,Dairy,34,11,106,121,20-09-2027,DEMO000422,Nandini Dairy
+423,Butter 100g,Dairy,41,14,119,139,01-10-2027,DEMO000423,FreshSip Foods
+424,Cheese 200g,Dairy,48,7,132,157,12-10-2027,DEMO000424,Demo Supplier
+425,Brown Bread,Bakery,10,10,145,175,23-10-2027,DEMO000425,Annapurna Traders
+426,Buns,Bakery,17,13,158,163,03-11-2027,DEMO000426,City Wholesale
+427,Rusk,Bakery,24,6,171,181,14-11-2027,DEMO000427,Fresh Mart
+428,Cake,Bakery,31,9,184,199,25-11-2027,DEMO000428,Daily Needs
+429,Potato Chips,Snacks,38,12,197,217,06-12-2027,DEMO000429,Metro Distributors
+430,Banana Chips,Snacks,45,5,210,235,17-12-2027,DEMO000430,Food World
+431,Namkeen,Snacks,7,8,23,53,28-12-2027,DEMO000431,Local Bakery
+432,Popcorn,Snacks,14,11,36,41,08-01-2027,DEMO000432,Nandini Dairy
+433,Peanuts,Snacks,21,14,49,59,19-01-2027,DEMO000433,FreshSip Foods
+434,Orange Juice,Beverages,28,7,62,77,30-01-2027,DEMO000434,Demo Supplier
+435,Apple Juice,Beverages,35,10,75,95,10-02-2027,DEMO000435,Annapurna Traders
+436,Mango Drink,Beverages,42,13,88,113,21-02-2027,DEMO000436,City Wholesale
+437,Lemon Drink,Beverages,49,6,101,131,04-03-2027,DEMO000437,Fresh Mart
+438,Packaged Water,Beverages,11,9,114,119,15-03-2027,DEMO000438,Daily Needs
+439,Sugar 1kg,Grains,18,12,127,137,26-03-2027,DEMO000439,Metro Distributors
+440,Cooking Oil 1L,Grains,25,5,140,155,06-04-2027,DEMO000440,Food World
+441,Curd 500g,Dairy,32,8,153,173,17-04-2027,DEMO000441,Local Bakery
+442,Paneer 200g,Dairy,39,11,166,191,28-04-2027,DEMO000442,Nandini Dairy
+443,Butter 100g,Dairy,46,14,179,209,09-05-2027,DEMO000443,FreshSip Foods
+444,Cheese 200g,Dairy,8,7,192,197,20-05-2027,DEMO000444,Demo Supplier
+445,Brown Bread,Bakery,15,10,205,215,31-05-2027,DEMO000445,Annapurna Traders
+446,Buns,Bakery,22,13,218,233,11-06-2027,DEMO000446,City Wholesale
+447,Rusk,Bakery,29,6,31,51,22-06-2027,DEMO000447,Fresh Mart
+448,Cake,Bakery,36,9,44,69,03-07-2027,DEMO000448,Daily Needs
+449,Potato Chips,Snacks,43,12,57,87,14-07-2027,DEMO000449,Metro Distributors
+450,Banana Chips,Snacks,5,5,70,75,25-07-2027,DEMO000450,Food World
+451,Namkeen,Snacks,12,8,83,93,05-08-2027,DEMO000451,Local Bakery
+452,Popcorn,Snacks,19,11,96,111,16-08-2027,DEMO000452,Nandini Dairy
+453,Peanuts,Snacks,26,14,109,129,27-08-2027,DEMO000453,FreshSip Foods
+454,Orange Juice,Beverages,33,7,122,147,07-09-2027,DEMO000454,Demo Supplier
+455,Apple Juice,Beverages,40,10,135,165,18-09-2027,DEMO000455,Annapurna Traders
+456,Mango Drink,Beverages,47,13,148,153,29-09-2027,DEMO000456,City Wholesale
+457,Lemon Drink,Beverages,9,6,161,171,10-10-2027,DEMO000457,Fresh Mart
+458,Packaged Water,Beverages,16,9,174,189,21-10-2027,DEMO000458,Daily Needs
+459,Sugar 1kg,Grains,23,12,187,207,01-11-2027,DEMO000459,Metro Distributors
+460,Cooking Oil 1L,Grains,30,5,200,225,12-11-2027,DEMO000460,Food World
+461,Curd 500g,Dairy,37,8,213,243,23-11-2027,DEMO000461,Local Bakery
+462,Paneer 200g,Dairy,44,11,26,31,04-12-2027,DEMO000462,Nandini Dairy
+463,Butter 100g,Dairy,6,14,39,49,15-12-2027,DEMO000463,FreshSip Foods
+464,Cheese 200g,Dairy,13,7,52,67,26-12-2027,DEMO000464,Demo Supplier
+465,Brown Bread,Bakery,20,10,65,85,06-01-2027,DEMO000465,Annapurna Traders
+466,Buns,Bakery,27,13,78,103,17-01-2027,DEMO000466,City Wholesale
+467,Rusk,Bakery,34,6,91,121,28-01-2027,DEMO000467,Fresh Mart
+468,Cake,Bakery,41,9,104,109,08-02-2027,DEMO000468,Daily Needs
+469,Potato Chips,Snacks,48,12,117,127,19-02-2027,DEMO000469,Metro Distributors
+470,Banana Chips,Snacks,10,5,130,145,02-03-2027,DEMO000470,Food World
+471,Namkeen,Snacks,17,8,143,163,13-03-2027,DEMO000471,Local Bakery
+472,Popcorn,Snacks,24,11,156,181,24-03-2027,DEMO000472,Nandini Dairy
+473,Peanuts,Snacks,31,14,169,199,04-04-2027,DEMO000473,FreshSip Foods
+474,Orange Juice,Beverages,38,7,182,187,15-04-2027,DEMO000474,Demo Supplier
+475,Apple Juice,Beverages,45,10,195,205,26-04-2027,DEMO000475,Annapurna Traders
+476,Mango Drink,Beverages,7,13,208,223,07-05-2027,DEMO000476,City Wholesale
+477,Lemon Drink,Beverages,14,6,21,41,18-05-2027,DEMO000477,Fresh Mart
+478,Packaged Water,Beverages,21,9,34,59,29-05-2027,DEMO000478,Daily Needs
+479,Sugar 1kg,Grains,28,12,47,77,09-06-2027,DEMO000479,Metro Distributors
+480,Cooking Oil 1L,Grains,35,5,60,65,20-06-2027,DEMO000480,Food World
+481,Curd 500g,Dairy,42,8,73,83,01-07-2027,DEMO000481,Local Bakery
+482,Paneer 200g,Dairy,49,11,86,101,12-07-2027,DEMO000482,Nandini Dairy
+483,Butter 100g,Dairy,11,14,99,119,23-07-2027,DEMO000483,FreshSip Foods
+484,Cheese 200g,Dairy,18,7,112,137,03-08-2027,DEMO000484,Demo Supplier
+485,Brown Bread,Bakery,25,10,125,155,14-08-2027,DEMO000485,Annapurna Traders
+486,Buns,Bakery,32,13,138,143,25-08-2027,DEMO000486,City Wholesale
+487,Rusk,Bakery,39,6,151,161,05-09-2027,DEMO000487,Fresh Mart
+488,Cake,Bakery,46,9,164,179,16-09-2027,DEMO000488,Daily Needs
+489,Potato Chips,Snacks,8,12,177,197,27-09-2027,DEMO000489,Metro Distributors
+490,Banana Chips,Snacks,15,5,190,215,08-10-2027,DEMO000490,Food World
+491,Namkeen,Snacks,22,8,203,233,19-10-2027,DEMO000491,Local Bakery
+492,Popcorn,Snacks,29,11,216,221,30-10-2027,DEMO000492,Nandini Dairy
+493,Peanuts,Snacks,36,14,29,39,10-11-2027,DEMO000493,FreshSip Foods
+494,Orange Juice,Beverages,43,7,42,57,21-11-2027,DEMO000494,Demo Supplier
+495,Apple Juice,Beverages,5,10,55,75,02-12-2027,DEMO000495,Annapurna Traders
+496,Mango Drink,Beverages,12,13,68,93,13-12-2027,DEMO000496,City Wholesale
+497,Lemon Drink,Beverages,19,6,81,111,24-12-2027,DEMO000497,Fresh Mart
+498,Packaged Water,Beverages,26,9,94,99,04-01-2027,DEMO000498,Daily Needs
+499,Sugar 1kg,Grains,33,12,107,117,15-01-2027,DEMO000499,Metro Distributors
+500,Cooking Oil 1L,Grains,40,5,120,135,26-01-2027,DEMO000500,Food World
+501,Curd 500g,Dairy,47,8,133,153,06-02-2027,DEMO000501,Local Bakery
+502,Paneer 200g,Dairy,9,11,146,171,17-02-2027,DEMO000502,Nandini Dairy
+503,Butter 100g,Dairy,16,14,159,189,28-02-2027,DEMO000503,FreshSip Foods
+504,Cheese 200g,Dairy,23,7,172,177,11-03-2027,DEMO000504,Demo Supplier
+505,Brown Bread,Bakery,30,10,185,195,22-03-2027,DEMO000505,Annapurna Traders
+506,Buns,Bakery,37,13,198,213,02-04-2027,DEMO000506,City Wholesale
+507,Rusk,Bakery,44,6,211,231,13-04-2027,DEMO000507,Fresh Mart
+508,Cake,Bakery,6,9,24,49,24-04-2027,DEMO000508,Daily Needs
+509,Potato Chips,Snacks,13,12,37,67,05-05-2027,DEMO000509,Metro Distributors
+510,Banana Chips,Snacks,20,5,50,55,16-05-2027,DEMO000510,Food World
+511,Namkeen,Snacks,27,8,63,73,27-05-2027,DEMO000511,Local Bakery
+512,Popcorn,Snacks,34,11,76,91,07-06-2027,DEMO000512,Nandini Dairy
+513,Peanuts,Snacks,41,14,89,109,18-06-2027,DEMO000513,FreshSip Foods
+514,Orange Juice,Beverages,48,7,102,127,29-06-2027,DEMO000514,Demo Supplier
+515,Apple Juice,Beverages,10,10,115,145,10-07-2027,DEMO000515,Annapurna Traders
+516,Mango Drink,Beverages,17,13,128,133,21-07-2027,DEMO000516,City Wholesale
+517,Lemon Drink,Beverages,24,6,141,151,01-08-2027,DEMO000517,Fresh Mart
+518,Packaged Water,Beverages,31,9,154,169,12-08-2027,DEMO000518,Daily Needs
+519,Sugar 1kg,Grains,38,12,167,187,23-08-2027,DEMO000519,Metro Distributors
+520,Cooking Oil 1L,Grains,45,5,180,205,03-09-2027,DEMO000520,Food World
+521,Curd 500g,Dairy,7,8,193,223,14-09-2027,DEMO000521,Local Bakery
+522,Paneer 200g,Dairy,14,11,206,211,25-09-2027,DEMO000522,Nandini Dairy
+523,Butter 100g,Dairy,21,14,219,229,06-10-2027,DEMO000523,FreshSip Foods
+524,Cheese 200g,Dairy,28,7,32,47,17-10-2027,DEMO000524,Demo Supplier
+525,Brown Bread,Bakery,35,10,45,65,28-10-2027,DEMO000525,Annapurna Traders
+526,Buns,Bakery,42,13,58,83,08-11-2027,DEMO000526,City Wholesale
+527,Rusk,Bakery,49,6,71,101,19-11-2027,DEMO000527,Fresh Mart
+528,Cake,Bakery,11,9,84,89,30-11-2027,DEMO000528,Daily Needs
+529,Potato Chips,Snacks,18,12,97,107,11-12-2027,DEMO000529,Metro Distributors
+530,Banana Chips,Snacks,25,5,110,125,22-12-2027,DEMO000530,Food World
+531,Namkeen,Snacks,32,8,123,143,02-01-2027,DEMO000531,Local Bakery
+532,Popcorn,Snacks,39,11,136,161,13-01-2027,DEMO000532,Nandini Dairy
+533,Peanuts,Snacks,46,14,149,179,24-01-2027,DEMO000533,FreshSip Foods
+534,Orange Juice,Beverages,8,7,162,167,04-02-2027,DEMO000534,Demo Supplier
+535,Apple Juice,Beverages,15,10,175,185,15-02-2027,DEMO000535,Annapurna Traders
+536,Mango Drink,Beverages,22,13,188,203,26-02-2027,DEMO000536,City Wholesale
+537,Lemon Drink,Beverages,29,6,201,221,09-03-2027,DEMO000537,Fresh Mart
+538,Packaged Water,Beverages,36,9,214,239,20-03-2027,DEMO000538,Daily Needs
+539,Sugar 1kg,Grains,43,12,27,57,31-03-2027,DEMO000539,Metro Distributors
+540,Cooking Oil 1L,Grains,5,5,40,45,11-04-2027,DEMO000540,Food World
+541,Curd 500g,Dairy,12,8,53,63,22-04-2027,DEMO000541,Local Bakery
+542,Paneer 200g,Dairy,19,11,66,81,03-05-2027,DEMO000542,Nandini Dairy
+543,Butter 100g,Dairy,26,14,79,99,14-05-2027,DEMO000543,FreshSip Foods
+544,Cheese 200g,Dairy,33,7,92,117,25-05-2027,DEMO000544,Demo Supplier
+545,Brown Bread,Bakery,40,10,105,135,05-06-2027,DEMO000545,Annapurna Traders
+546,Buns,Bakery,47,13,118,123,16-06-2027,DEMO000546,City Wholesale
+547,Rusk,Bakery,9,6,131,141,27-06-2027,DEMO000547,Fresh Mart
+548,Cake,Bakery,16,9,144,159,08-07-2027,DEMO000548,Daily Needs
+549,Potato Chips,Snacks,23,12,157,177,19-07-2027,DEMO000549,Metro Distributors
+550,Banana Chips,Snacks,30,5,170,195,30-07-2027,DEMO000550,Food World
+551,Namkeen,Snacks,37,8,183,213,10-08-2027,DEMO000551,Local Bakery
+552,Popcorn,Snacks,44,11,196,201,21-08-2027,DEMO000552,Nandini Dairy
+553,Peanuts,Snacks,6,14,209,219,01-09-2027,DEMO000553,FreshSip Foods
+554,Orange Juice,Beverages,13,7,22,37,12-09-2027,DEMO000554,Demo Supplier
+555,Apple Juice,Beverages,20,10,35,55,23-09-2027,DEMO000555,Annapurna Traders
+556,Mango Drink,Beverages,27,13,48,73,04-10-2027,DEMO000556,City Wholesale
+557,Lemon Drink,Beverages,34,6,61,91,15-10-2027,DEMO000557,Fresh Mart
+558,Packaged Water,Beverages,41,9,74,79,26-10-2027,DEMO000558,Daily Needs
+559,Sugar 1kg,Grains,48,12,87,97,06-11-2027,DEMO000559,Metro Distributors
+560,Cooking Oil 1L,Grains,10,5,100,115,17-11-2027,DEMO000560,Food World
+561,Curd 500g,Dairy,17,8,113,133,28-11-2027,DEMO000561,Local Bakery
+562,Paneer 200g,Dairy,24,11,126,151,09-12-2027,DEMO000562,Nandini Dairy
+563,Butter 100g,Dairy,31,14,139,169,20-12-2027,DEMO000563,FreshSip Foods
+564,Cheese 200g,Dairy,38,7,152,157,31-12-2027,DEMO000564,Demo Supplier
+565,Brown Bread,Bakery,45,10,165,175,11-01-2027,DEMO000565,Annapurna Traders
+566,Buns,Bakery,7,13,178,193,22-01-2027,DEMO000566,City Wholesale
+567,Rusk,Bakery,14,6,191,211,02-02-2027,DEMO000567,Fresh Mart
+568,Cake,Bakery,21,9,204,229,13-02-2027,DEMO000568,Daily Needs
+569,Potato Chips,Snacks,28,12,217,247,24-02-2027,DEMO000569,Metro Distributors
+570,Banana Chips,Snacks,35,5,30,35,07-03-2027,DEMO000570,Food World
+571,Namkeen,Snacks,42,8,43,53,18-03-2027,DEMO000571,Local Bakery
+572,Popcorn,Snacks,49,11,56,71,29-03-2027,DEMO000572,Nandini Dairy
+573,Peanuts,Snacks,11,14,69,89,09-04-2027,DEMO000573,FreshSip Foods
+574,Orange Juice,Beverages,18,7,82,107,20-04-2027,DEMO000574,Demo Supplier
+575,Apple Juice,Beverages,25,10,95,125,01-05-2027,DEMO000575,Annapurna Traders
+576,Mango Drink,Beverages,32,13,108,113,12-05-2027,DEMO000576,City Wholesale
+577,Lemon Drink,Beverages,39,6,121,131,23-05-2027,DEMO000577,Fresh Mart
+578,Packaged Water,Beverages,46,9,134,149,03-06-2027,DEMO000578,Daily Needs
+579,Sugar 1kg,Grains,8,12,147,167,14-06-2027,DEMO000579,Metro Distributors
+580,Cooking Oil 1L,Grains,15,5,160,185,25-06-2027,DEMO000580,Food World
+581,Curd 500g,Dairy,22,8,173,203,06-07-2027,DEMO000581,Local Bakery
+582,Paneer 200g,Dairy,29,11,186,191,17-07-2027,DEMO000582,Nandini Dairy
+583,Butter 100g,Dairy,36,14,199,209,28-07-2027,DEMO000583,FreshSip Foods
+584,Cheese 200g,Dairy,43,7,212,227,08-08-2027,DEMO000584,Demo Supplier
+585,Brown Bread,Bakery,5,10,25,45,19-08-2027,DEMO000585,Annapurna Traders
+586,Buns,Bakery,12,13,38,63,30-08-2027,DEMO000586,City Wholesale
+587,Rusk,Bakery,19,6,51,81,10-09-2027,DEMO000587,Fresh Mart
+588,Cake,Bakery,26,9,64,69,21-09-2027,DEMO000588,Daily Needs
+589,Potato Chips,Snacks,33,12,77,87,02-10-2027,DEMO000589,Metro Distributors
+590,Banana Chips,Snacks,40,5,90,105,13-10-2027,DEMO000590,Food World
+591,Namkeen,Snacks,47,8,103,123,24-10-2027,DEMO000591,Local Bakery
+592,Popcorn,Snacks,9,11,116,141,04-11-2027,DEMO000592,Nandini Dairy
+593,Peanuts,Snacks,16,14,129,159,15-11-2027,DEMO000593,FreshSip Foods
+594,Orange Juice,Beverages,23,7,142,147,26-11-2027,DEMO000594,Demo Supplier
+595,Apple Juice,Beverages,30,10,155,165,07-12-2027,DEMO000595,Annapurna Traders
+596,Mango Drink,Beverages,37,13,168,183,18-12-2027,DEMO000596,City Wholesale
+597,Lemon Drink,Beverages,44,6,181,201,29-12-2027,DEMO000597,Fresh Mart
+598,Packaged Water,Beverages,6,9,194,219,09-01-2027,DEMO000598,Daily Needs
+599,Sugar 1kg,Grains,13,12,207,237,20-01-2027,DEMO000599,Metro Distributors

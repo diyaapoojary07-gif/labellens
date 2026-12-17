@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabelLens — Smart Stock Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand-box">
+        <div class="brand-name">LabelLens</div>
+        <div class="brand-sub">SMART STOCK ASSISTANT</div>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" data-screen="dashboard">Dashboard</button>
+        <button class="nav-item" data-screen="add-product">Add Product</button>
+        <button class="nav-item" data-screen="inventory">Inventory</button>
+        <button class="nav-item" data-screen="expiry-alerts">Expiry Alerts</button>
+        <button class="nav-item" data-screen="smart-discount">Smart Discount</button>
+        <button class="nav-item" data-screen="low-stock">Low Stock</button>
+        <button class="nav-item" data-screen="staff">Staff</button>
+        <button class="nav-item" data-screen="reports">Reports</button>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-panel">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Shop Dashboard</h1>
+          <p id="pageSubtitle">Expiry status, low stock and alerts at a glance</p>
+        </div>
+        <div class="role-pill" id="roleBadge">SHOPKEEPER ▾</div>
+      </header>
+
+      <main class="content-area" id="contentArea"></main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
